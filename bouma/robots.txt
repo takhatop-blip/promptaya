@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://takhatop-blip.github.io/bouma/sitemap.xml

@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
 Sitemap: https://takhatop-blip.github.io/promptaya/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/bouma/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/hawaditalkharita/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/tarkibaty/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/beemagicaiarabi/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/falak/sitemap.xml
+Sitemap: https://takhatop-blip.github.io/promptaya/waraelsoura/sitemap.xml
